@@ -1,0 +1,10 @@
+OOP Fundamentals,What does OOP stand for?,Object-Oriented Programming
+OOP Fundamentals,Which of the following is NOT a core principle of OOP?,Compilation
+OOP Fundamentals,What is encapsulation in object-oriented programming?,Binding data and methods
+OOP Fundamentals,Which keyword is used in C# to inherit a class?,:
+OOP Fundamentals,What is the purpose of a constructor in a class?,To initialize objects
+OOP Fundamentals,Which concept allows multiple methods with the same name but different parameters?,Overloading
+OOP Fundamentals,What is the base class for all classes in C#?,System.Object
+OOP Fundamentals,What is the difference between a class and an object?,Class is a blueprint, object is an instance
+OOP Fundamentals,Which access modifier makes a member accessible only within its own class?,private
+OOP Fundamentals,What is polymorphism in OOP?,Ability to take many forms
